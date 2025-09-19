@@ -1,0 +1,19 @@
+# Development dependencies
+node_modules/
+src/
+package.json
+package-lock.json
+vite.config.js
+npm-debug.log*
+
+# Development environment files
+.env.local
+.env.development
+.vscode/
+.idea/
+
+# Build artifacts (keep dist for deployment)
+# dist/  <- Don't ignore this, you need it
+
+# Logs
+*.log

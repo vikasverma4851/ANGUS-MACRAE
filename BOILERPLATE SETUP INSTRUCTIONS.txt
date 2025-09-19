@@ -1,0 +1,37 @@
+
+1) In the folder xampp > htdocs, add a folder called 'development'
+
+2) In the development folder, create a new folder with the project name, and copy in the files from the boilerplate
+
+3) Drag the project into VSCode, open the terminal, and run "npm i --save-dev"
+
+4) Go to vite.config.js in the root, and update the directory constant, to the corrrect file path for project folder created above.
+
+5) Open an instance of xampp and run Apache server
+
+6) In VSCode, in the terminal run "npx vite" and open http://localhost:5173/index.php in the browser
+
+
+At this point you should see the placeholder content for the boilerplate, which is the Flexbox/SCSS Grid System Demo
+
+The vite build system includes live reload in the browser, as well as a number of other features.
+
+If creating a new page in the boilerplate, it should be added into server: proxy: in the vite.config.js, in order for the PHP on that page to work properly.
+
+This boilerplate is based on the vite build system, and uses custom PHP functions for including template partials which can be found in src/partials/...
+
+The SCSS/Flexbox grid system is integrated into the boilerplate, and the scss will automatically watch and compile on the fly, as well as compiling on build.
+
+Additional partials should be added into css/partials.. and all files are referenced from main.scss
+
+The grid system operates in a similar way to bootstrap, but there are a number of additional features, componants and modules. These can be enabled and configured in grid-config.scss
+
+Do not edit any of the other grid or componant files.
+
+In development the 'theme' option should be set to false - this is just for the demo.
+
+
+
+
+
+
